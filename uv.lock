@@ -1,0 +1,19 @@
+version = 1
+revision = 3
+requires-python = ">=3.14"
+
+[manifest]
+members = [
+    "vscode-pyenv-repro",
+    "workspace-member-one",
+]
+
+[[package]]
+name = "vscode-pyenv-repro"
+version = "0.1.0"
+source = { virtual = "." }
+
+[[package]]
+name = "workspace-member-one"
+version = "0.1.0"
+source = { virtual = "workspace-member-one" }
